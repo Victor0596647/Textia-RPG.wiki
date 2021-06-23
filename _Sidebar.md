@@ -7,3 +7,6 @@
 * Walkthrough
 * Commands <br> 1. Basic <br> 2. Idle <br> 3. Merchant <br> 4. Dungeon <br> 5. Arena
 * Battle Mechanics
+
+***
+
